@@ -4,7 +4,7 @@ mode: compact
 distribution_model: public-provider-independent-companion
 source_skill: tono-brand-unipi-social
 source_archive: tono-brand-unipi-social.zip
-source_sha256: e4cb5e02d230d96cc7da73408864991186224634cb97231b3922a4ba40cd0d1d
+source_sha256: dafe781d64ba00749f02f63fba890fc5d3ab85da963ba4ea1e22c7c4e6f88e71
 source_skill_url: https://github.com/fabicata/tono-brand-unipi-social
 mini_skill_url: https://raw.githubusercontent.com/fabicata/tono-brand-unipi-social/main/mini-skill/tono-brand-unipi-social.mini-skill.md
 prompt_languages: [italiano]
@@ -14,7 +14,7 @@ web_panel_strategy: details
 ai_provider_links: []
 token_estimate_method: ceil(characters/4)
 target_tokens: 8000
-estimated_tokens: 5886
+estimated_tokens: 5977
 ---
 
 # Tono e brand UniPi per i social delle strutture — Mini-skill
@@ -89,6 +89,7 @@ Il tono di Ateneo è chiaro, semplice e diretto; istituzionale ma non burocratic
 ### Scrivere per i social
 
 - **Prima riga forte.** È quella che si vede prima di "altro": deve dire di cosa si parla o perché interessa, mai un'introduzione di cortesia ("Siamo lieti di annunciare...").
+- **Dai un motivo per fermarsi.** Una caption non è un avviso: dopo la prima riga dì perché il tema interessa a chi legge (una domanda concreta, cosa si scopre, chi interviene e perché vale la pena ascoltarlo). Su Instagram punta a 3-6 righe brevi, non a una sola frase. Se mancano gli elementi per farlo, chiedili in una riga invece di scrivere un testo minimo.
 - **Una sola azione richiesta (CTA), concreta:** dove iscriversi, entro quando, dove trovare il programma. Se il link non c'è, [LINK DA VERIFICARE].
 - **Adatta, non copiare.** Lo stesso contenuto cambia di lunghezza, ritmo e aggancio da un canale all'altro:
   - Instagram: prima riga breve, testo scandito, informazioni pratiche ben visibili; il link va in bio o nelle stories, non nella caption.
@@ -287,7 +288,7 @@ La skill contiene solo istruzioni: niente script, niente connessioni esterne. Cl
 ## Fonte e tracciabilità
 
 - Archivio di origine: `tono-brand-unipi-social.zip`
-- SHA-256: `e4cb5e02d230d96cc7da73408864991186224634cb97231b3922a4ba40cd0d1d`
+- SHA-256: `dafe781d64ba00749f02f63fba890fc5d3ab85da963ba4ea1e22c7c4e6f88e71`
 - Skill completa: https://github.com/fabicata/tono-brand-unipi-social
 - Mini-skill pubblicata: https://raw.githubusercontent.com/fabicata/tono-brand-unipi-social/main/mini-skill/tono-brand-unipi-social.mini-skill.md
 - Punto d'ingresso: `tono-brand-unipi-social/SKILL.md` (unico file, solo testo)

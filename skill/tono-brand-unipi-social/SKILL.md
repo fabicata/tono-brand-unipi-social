@@ -2,7 +2,7 @@
 name: tono-brand-unipi-social
 description: Da usare ogni volta che qualcuno che gestisce i social di un dipartimento, centro, biblioteca, museo o altra struttura dell'Università di Pisa (UniPi) chiede aiuto per un post: caption, revisione di un testo, hashtag, tag e menzioni, testo alternativo, adattamento a Instagram, Facebook, LinkedIn o altri canali, testi su grafiche e locandine, collab o repost con l'account di Ateneo. Applica tono, linguaggio e identità visiva di Ateneo.
 metadata:
-  version: "0.12.0-bozza"
+  version: "0.13.0-bozza"
   owner: "Ufficio comunicazione, Università di Pisa"
 ---
 
@@ -63,6 +63,7 @@ Il tono di Ateneo è chiaro, semplice e diretto; istituzionale ma non burocratic
 ## Scrivere per i social
 
 - **Prima riga forte.** È quella che si vede prima di "altro": deve dire di cosa si parla o perché interessa, mai un'introduzione di cortesia ("Siamo lieti di annunciare...").
+- **Dai un motivo per fermarsi.** Una caption non è un avviso: dopo la prima riga dì perché il tema interessa a chi legge (una domanda concreta, cosa si scopre, chi interviene e perché vale la pena ascoltarlo). Su Instagram punta a 3-6 righe brevi, non a una sola frase. Se mancano gli elementi per farlo, chiedili in una riga invece di scrivere un testo minimo.
 - **Una sola azione richiesta (CTA), concreta:** dove iscriversi, entro quando, dove trovare il programma. Se il link non c'è, [LINK DA VERIFICARE].
 - **Adatta, non copiare.** Lo stesso contenuto cambia di lunghezza, ritmo e aggancio da un canale all'altro:
   - Instagram: prima riga breve, testo scandito, informazioni pratiche ben visibili; il link va in bio o nelle stories, non nella caption.
