@@ -15,6 +15,16 @@ Apri una nuova conversazione e incolla il prompt che trovi nella sezione "Prompt
 
 Se l'AI dice di non riuscire ad aprire il link, non sta applicando le regole: prova con un'altra AI o installa la skill completa.
 
+## Più contenuto dai, migliore è la risposta
+
+Le regole servono a dare il tono giusto, ma non possono inventare quello che manca. Se chiedi solo "fai un post per il seminario di giovedì", ottieni un testo corretto ma piatto, pieno di [DA VERIFICARE]. Se aggiungi chi interviene, di cosa parla, perché dovrebbe interessare e come si partecipa, la caption diventa molto più efficace.
+
+Esempio di richiesta povera:
+> Scrivimi un post Instagram per il seminario sulla transizione energetica del nostro dipartimento, giovedì in aula magna.
+
+Esempio di richiesta ricca:
+> Scrivimi un post Instagram per il seminario sulla transizione energetica del Dipartimento di [nome], giovedì [data] alle [ora] in aula magna. Interviene [nome e ruolo], che parlerà di come le comunità energetiche possono abbassare le bollette. Ingresso libero, programma su [link]. Pubblico: studentesse e studenti.
+
 ## Installare la skill completa in Claude
 
 1. Scarica [`tono-brand-unipi-social.zip`](skill/tono-brand-unipi-social.zip).
