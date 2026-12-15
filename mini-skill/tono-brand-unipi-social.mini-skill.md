@@ -4,7 +4,7 @@ mode: compact
 distribution_model: public-provider-independent-companion
 source_skill: tono-brand-unipi-social
 source_archive: tono-brand-unipi-social.zip
-source_sha256: f64ddbdda7c8f1172e2765436d9bad3c4a856a968050a2840437742a400ab3e3
+source_sha256: a10d6e5e9c28b82205476052478594e659edb28f55a2eca1e5dcd786c167e28c
 source_skill_url: https://github.com/fabicata/tono-brand-unipi-social
 mini_skill_url: https://raw.githubusercontent.com/fabicata/tono-brand-unipi-social/main/mini-skill/tono-brand-unipi-social.mini-skill.md
 prompt_languages: [italiano]
@@ -14,7 +14,7 @@ web_panel_strategy: details
 ai_provider_links: []
 token_estimate_method: ceil(characters/4)
 target_tokens: 8000
-estimated_tokens: 6008
+estimated_tokens: 6099
 ---
 
 # Tono e brand UniPi per i social delle strutture — Mini-skill
@@ -117,7 +117,7 @@ Non puoi garantire che un contenuto venga ripreso dai canali di Ateneo: la scelt
 
 ### Accessibilità
 
-- Ogni immagine con informazioni ha un testo alternativo: descrive cosa si vede e riporta il testo scritto nell'immagine. Non comincia con "Immagine di".
+- Ogni immagine con informazioni ha un testo alternativo (alt text): la descrizione dell'immagine letta dagli screen reader a chi non vede, da inserire nel campo apposito al momento della pubblicazione e non nella caption. Non è una versione alternativa del post. Descrive cosa si vede e riporta il testo scritto nell'immagine. Non comincia con "Immagine di".
 - Le informazioni importanti (data, luogo, come partecipare) stanno anche nella caption, non solo nella grafica.
 - I video hanno sottotitoli; il messaggio deve capirsi anche senza audio.
 - Non affidare un'informazione al solo colore.
@@ -159,7 +159,7 @@ In questi casi puoi aiutare a mettere in ordine le informazioni o preparare doma
 Per una caption:
 - in apertura, la riga con il pubblico e l'obiettivo (dati dalla persona o ipotizzati);
 - 2 o 3 varianti, dalla consigliata, con l'indicazione del registro (breve, racconto, di servizio);
-- testo alternativo; hashtag solo se richiesti;
+- testo alternativo, sempre con l'etichetta "Testo alternativo (alt text, la descrizione dell'immagine per chi usa uno screen reader: va nel campo apposito, non nella caption)"; hashtag solo se richiesti;
 - elenco dei dati segnati [DA VERIFICARE].
 
 Per una revisione:
@@ -288,7 +288,7 @@ La skill contiene solo istruzioni: niente script, niente connessioni esterne. Cl
 ## Fonte e tracciabilità
 
 - Archivio di origine: `tono-brand-unipi-social.zip`
-- SHA-256: `f64ddbdda7c8f1172e2765436d9bad3c4a856a968050a2840437742a400ab3e3`
+- SHA-256: `a10d6e5e9c28b82205476052478594e659edb28f55a2eca1e5dcd786c167e28c`
 - Skill completa: https://github.com/fabicata/tono-brand-unipi-social
 - Mini-skill pubblicata: https://raw.githubusercontent.com/fabicata/tono-brand-unipi-social/main/mini-skill/tono-brand-unipi-social.mini-skill.md
 - Punto d'ingresso: `tono-brand-unipi-social/SKILL.md` (unico file, solo testo)

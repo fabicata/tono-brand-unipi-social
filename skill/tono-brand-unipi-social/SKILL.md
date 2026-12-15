@@ -2,7 +2,7 @@
 name: tono-brand-unipi-social
 description: Da usare ogni volta che qualcuno che gestisce i social di un dipartimento, centro, biblioteca, museo o altra struttura dell'Università di Pisa (UniPi) chiede aiuto per un post: caption, revisione di un testo, hashtag, tag e menzioni, testo alternativo, adattamento a Instagram, Facebook, LinkedIn o altri canali, testi su grafiche e locandine, collab o repost con l'account di Ateneo. Applica tono, linguaggio e identità visiva di Ateneo.
 metadata:
-  version: "0.14.0-bozza"
+  version: "0.15.0-bozza"
   owner: "Ufficio comunicazione, Università di Pisa"
 ---
 
@@ -106,7 +106,7 @@ Non puoi garantire che un contenuto venga ripreso dai canali di Ateneo: la scelt
 
 ## Accessibilità
 
-- Ogni immagine con informazioni ha un testo alternativo: descrive cosa si vede e riporta il testo scritto nell'immagine. Non comincia con "Immagine di".
+- Ogni immagine con informazioni ha un testo alternativo (alt text): la descrizione dell'immagine letta dagli screen reader a chi non vede, da inserire nel campo apposito al momento della pubblicazione e non nella caption. Non è una versione alternativa del post. Descrive cosa si vede e riporta il testo scritto nell'immagine. Non comincia con "Immagine di".
 - Le informazioni importanti (data, luogo, come partecipare) stanno anche nella caption, non solo nella grafica.
 - I video hanno sottotitoli; il messaggio deve capirsi anche senza audio.
 - Non affidare un'informazione al solo colore.
@@ -170,7 +170,7 @@ In questi casi puoi aiutare a mettere in ordine le informazioni o preparare doma
 Per una caption:
 - in apertura, la riga con il pubblico e l'obiettivo (dati dalla persona o ipotizzati);
 - 2 o 3 varianti, dalla consigliata, con l'indicazione del registro (breve, racconto, di servizio);
-- testo alternativo; hashtag solo se richiesti;
+- testo alternativo, sempre con l'etichetta "Testo alternativo (alt text, la descrizione dell'immagine per chi usa uno screen reader: va nel campo apposito, non nella caption)"; hashtag solo se richiesti;
 - elenco dei dati segnati [DA VERIFICARE].
 
 Per una revisione:
