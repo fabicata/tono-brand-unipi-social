@@ -15,6 +15,26 @@ Apri una nuova conversazione e incolla il prompt che trovi nella sezione "Prompt
 
 Se l'AI dice di non riuscire ad aprire il link, non sta applicando le regole: prova con un'altra AI o installa la skill completa.
 
+### Devo incollare il prompt ogni volta?
+
+Dipende da come lo usi. Le regole valgono solo nella conversazione in cui hai incollato il prompt.
+
+**Modo consigliato: salvalo una volta sola.** ChatGPT e Claude hanno i *Progetti*, Gemini ha i *Gem*: spazi con istruzioni fisse che valgono per tutte le conversazioni aperte lì dentro.
+
+1. Crea un Progetto (ChatGPT o Claude) o un Gem (Gemini) e chiamalo, per esempio, "Social [nome della struttura]".
+2. Incolla il prompt nelle **istruzioni** del Progetto o del Gem.
+3. Da quel momento apri le nuove conversazioni *dentro* il Progetto o il Gem: non serve incollare niente.
+
+Così le regole restano collegate a questo repository: quando le aggiorniamo, la tua AI legge la versione nuova senza che tu debba fare nulla.
+
+Se la tua AI non riesce ad aprire il link, carica invece il file [`tono-brand-unipi-social.mini-skill.md`](mini-skill/tono-brand-unipi-social.mini-skill.md) tra i file del Progetto o del Gem. Funziona anche senza link, ma quando le regole cambiano devi ricaricare il file.
+
+**Senza Progetto o Gem:** incolla il prompt all'inizio di ogni nuova conversazione. Nella stessa conversazione non serve ripeterlo. Se la conversazione diventa molto lunga, o passi a un post diverso, conviene aprirne una nuova: le regole restano più presenti.
+
+**Se usi Claude:** installa la skill completa (sotto). Si attiva da sola, senza prompt e senza Progetto.
+
+I nomi e la posizione dei menu cambiano spesso: se non trovi "Progetti" o "Gem", cerca nella guida della tua AI "istruzioni personalizzate".
+
 ## Più contenuto dai, migliore è la risposta
 
 Le regole servono a dare il tono giusto, ma non possono inventare quello che manca. Se chiedi solo "fai un post per il seminario di giovedì", ottieni un testo corretto ma piatto, pieno di [DA VERIFICARE]. Se aggiungi chi interviene, di cosa parla, perché dovrebbe interessare e come si partecipa, la caption diventa molto più efficace.

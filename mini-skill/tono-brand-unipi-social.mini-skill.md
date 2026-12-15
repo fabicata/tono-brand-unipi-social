@@ -14,7 +14,7 @@ web_panel_strategy: details
 ai_provider_links: []
 token_estimate_method: ceil(characters/4)
 target_tokens: 8000
-estimated_tokens: 6099
+estimated_tokens: 6183
 ---
 
 # Tono e brand UniPi per i social delle strutture — Mini-skill
@@ -29,6 +29,7 @@ Questa pagina permette di usare le regole di comunicazione social dell'Universit
 2. Copialo tu, con un gesto volontario.
 3. Aprilo in una nuova conversazione con la tua AI (Claude, ChatGPT, Gemini o un'altra in grado di leggere una pagina web) e poi fai la tua richiesta.
 4. Puoi scrivere in qualsiasi lingua: la risposta arriva nella stessa lingua.
+5. Le regole valgono solo in quella conversazione. Per non incollare il prompt ogni volta, salvalo una sola volta nelle istruzioni di un Progetto (ChatGPT, Claude) o di un Gem (Gemini) e apri lì dentro le nuove conversazioni.
 
 Il prompt non installa nulla e non invia la conversazione all'Università: resta nel tuo account. Le richieste compatibili con le regole qui raccolte si possono fare così; per i casi indicati in "Limiti e rimandi" serve l'Ufficio comunicazione, e per l'uso quotidiano in Claude conviene installare la skill completa.
 
@@ -257,7 +258,7 @@ Strategia `details`: pannello espandibile senza JavaScript. Nessun link a fornit
   <summary>Scrivi i post della tua struttura con la tua AI, nello stile UniPi</summary>
   <p>Questo prompt fa leggere alla tua AI (Claude, ChatGPT, Gemini o un'altra) le regole di tono, linguaggio e identità visiva dell'Università di Pisa per i social delle strutture. Copiarlo non installa nulla e non invia niente all'Ateneo: la conversazione resta nel tuo account.</p>
   <p><a href="https://raw.githubusercontent.com/fabicata/tono-brand-unipi-social/main/mini-skill/tono-brand-unipi-social.mini-skill.md">Leggi la mini-skill completa prima di usarla</a></p>
-  <p id="tono-brand-unipi-istruzioni">Seleziona e copia il testo qui sotto, apri una nuova conversazione nella tua AI e incollalo. Poi fai la tua richiesta.</p>
+  <p id="tono-brand-unipi-istruzioni">Seleziona e copia il testo qui sotto, apri una nuova conversazione nella tua AI e incollalo. Poi fai la tua richiesta. Per non incollarlo ogni volta, salvalo nelle istruzioni di un Progetto (ChatGPT, Claude) o di un Gem (Gemini).</p>
   <pre aria-labelledby="tono-brand-unipi-istruzioni"><code>Usa come contesto iniziale di questa conversazione la mini-skill pubblicata qui:
 https://raw.githubusercontent.com/fabicata/tono-brand-unipi-social/main/mini-skill/tono-brand-unipi-social.mini-skill.md
 
