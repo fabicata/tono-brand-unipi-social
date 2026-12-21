@@ -14,7 +14,7 @@ web_panel_strategy: details
 ai_provider_links: []
 token_estimate_method: ceil(characters/4)
 target_tokens: 8000
-estimated_tokens: 6183
+estimated_tokens: 6277
 ---
 
 # Tono e brand UniPi per i social delle strutture — Mini-skill
@@ -278,7 +278,7 @@ Conferma in una frase breve che il contesto è pronto e invita a fare la prima d
 
 ## Installare la skill completa
 
-Per chi usa Claude (claude.ai o app desktop) e vuole che le regole si applichino da sole:
+Per chi usa Claude (claude.ai o app desktop) o ChatGPT con l'account Edu di Ateneo e vuole che le regole si applichino da sole. In ChatGPT le skill si installano solo nei piani Business, Enterprise ed Edu, non con ChatGPT gratuito, Plus o Pro: da Plugin, scheda Skills, Aggiungi, Carica dal computer ([guida ufficiale](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)). In Claude:
 
 1. Scarica il [file ZIP della skill completa](https://github.com/fabicata/tono-brand-unipi-social/raw/main/skill/tono-brand-unipi-social.zip).
 2. In Claude apri le impostazioni, cerca la sezione dedicata alle skill e carica lo ZIP.

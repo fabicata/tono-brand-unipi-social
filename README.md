@@ -7,7 +7,7 @@ Regole di tono, linguaggio, accessibilità e identità visiva per chi gestisce i
 | Cosa | Per chi | Dove |
 |---|---|---|
 | **Mini-skill** | Chi usa qualsiasi AI (Claude, ChatGPT, Gemini…) e non vuole installare nulla | [`mini-skill/tono-brand-unipi-social.mini-skill.md`](mini-skill/tono-brand-unipi-social.mini-skill.md) |
-| **Skill completa** | Chi usa Claude e vuole che le regole si applichino da sole | [`skill/tono-brand-unipi-social.zip`](skill/tono-brand-unipi-social.zip) |
+| **Skill completa** | Chi usa Claude o ChatGPT Edu (la licenza di Ateneo) e vuole che le regole si applichino da sole | [`skill/tono-brand-unipi-social.zip`](skill/tono-brand-unipi-social.zip) |
 
 ## Usare la mini-skill con la tua AI
 
@@ -31,7 +31,7 @@ Se la tua AI non riesce ad aprire il link, carica invece il file [`tono-brand-un
 
 **Senza Progetto o Gem:** incolla il prompt all'inizio di ogni nuova conversazione. Nella stessa conversazione non serve ripeterlo. Se la conversazione diventa molto lunga, o passi a un post diverso, conviene aprirne una nuova: le regole restano più presenti.
 
-**Se usi Claude:** installa la skill completa (sotto). Si attiva da sola, senza prompt e senza Progetto.
+**Se usi Claude o ChatGPT con l'account Edu di Ateneo:** installa la skill completa (sotto). Si attiva da sola, senza prompt e senza Progetto.
 
 I nomi e la posizione dei menu cambiano spesso: se non trovi "Progetti" o "Gem", cerca nella guida della tua AI "istruzioni personalizzate".
 
@@ -45,7 +45,21 @@ Esempio di richiesta povera:
 Esempio di richiesta ricca:
 > Scrivimi un post Instagram per il seminario sulla transizione energetica del Dipartimento di [nome], giovedì [data] alle [ora] in aula magna. Interviene [nome e ruolo], che parlerà di come le comunità energetiche possono abbassare le bollette. Ingresso libero, programma su [link]. Pubblico: studentesse e studenti.
 
-## Installare la skill completa in Claude
+## Installare la skill completa
+
+La skill completa si applica da sola quando chiedi aiuto per un post, senza incollare il prompt. Funziona in Claude e in ChatGPT, che usano lo stesso formato aperto delle skill.
+
+### In ChatGPT Edu (account di Ateneo)
+
+Le skill in ChatGPT sono disponibili solo nei piani Business, Enterprise ed Edu: **con ChatGPT gratuito, Plus o Pro non si possono installare.** L'Università di Pisa ha la licenza ChatGPT Edu, quindi usa l'account di Ateneo.
+
+1. Scarica [`tono-brand-unipi-social.zip`](skill/tono-brand-unipi-social.zip).
+2. In ChatGPT apri **Plugin** nella barra laterale, poi la scheda **Skills**, **Aggiungi** e **Carica dal computer**.
+3. Dopo il controllo automatico di ChatGPT, prova in una nuova conversazione.
+
+Se l'opzione non compare, il caricamento delle skill potrebbe non essere abilitato per il tuo account: chiedi agli amministratori della licenza. Guida ufficiale: [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). *Nota: in ChatGPT la skill non è ancora stata provata.*
+
+### In Claude (claude.ai o app desktop)
 
 1. Scarica [`tono-brand-unipi-social.zip`](skill/tono-brand-unipi-social.zip).
 2. In Claude apri le impostazioni, cerca la sezione dedicata alle skill e carica lo ZIP.
