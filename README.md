@@ -57,7 +57,7 @@ Le skill in ChatGPT sono disponibili solo nei piani Business, Enterprise ed Edu:
 2. In ChatGPT apri **Plugin** nella barra laterale, poi la scheda **Skills**, **Aggiungi** e **Carica dal computer**.
 3. Dopo il controllo automatico di ChatGPT, prova in una nuova conversazione.
 
-Se l'opzione non compare, il caricamento delle skill potrebbe non essere abilitato per il tuo account: chiedi agli amministratori della licenza. Guida ufficiale: [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). *Nota: in ChatGPT la skill non è ancora stata provata.*
+Se l'opzione non compare, il caricamento delle skill potrebbe non essere abilitato per il tuo account: chiedi agli amministratori della licenza. Guida ufficiale: [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
 ### In Claude (claude.ai o app desktop)
 
