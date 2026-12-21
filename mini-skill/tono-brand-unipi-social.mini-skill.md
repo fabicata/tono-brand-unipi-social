@@ -294,4 +294,5 @@ La skill contiene solo istruzioni: niente script, niente connessioni esterne. Cl
 - Mini-skill pubblicata: https://raw.githubusercontent.com/fabicata/tono-brand-unipi-social/main/mini-skill/tono-brand-unipi-social.mini-skill.md
 - Punto d'ingresso: `tono-brand-unipi-social/SKILL.md` (unico file, solo testo)
 - Omissioni: nessuna regola omessa; esclusi i materiali grafici ufficiali, non contenuti nell'archivio.
+- Licenza: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 - Generata con [Mini-skill Creator](https://github.com/Unipisa/mini-skill-creator) 1.2.0, modalità `compact`. Stima dei token: ceil(caratteri/4).

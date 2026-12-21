@@ -68,3 +68,7 @@ Ufficio comunicazione: comunicazione@unipi.it oppure fabiano.catania@unipi.it
 ## Come è stata fatta
 
 La mini-skill è generata dalla skill completa seguendo [Mini Skill Creator](https://github.com/Unipisa/mini-skill-creator) 1.2.0 (modalità `compact`). L'impronta SHA-256 dello ZIP è indicata nella mini-skill, nella sezione "Fonte e tracciabilità".
+
+## Licenza
+
+I testi di questo repository sono rilasciati con licenza [Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.it): puoi riusarli e adattarli, anche per altre strutture o atenei, citando la fonte (Ufficio comunicazione, Università di Pisa) e indicando se hai fatto modifiche. Il testo completo è nel file [LICENSE](LICENSE). Logo e marchi dell'Università di Pisa non sono coperti da questa licenza.
